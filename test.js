@@ -1,4 +1,7 @@
+import "./index.js"
+
 async function testHealth() {
+  await new Promise(resolve => setTimeout(resolve, 500)); // Wait for server
   try {
     const res = await fetch("http://localhost:3000/health")
     const text = await res.text()
